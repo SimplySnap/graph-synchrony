@@ -5,3 +5,9 @@ imgs/
 
 #latex folder, so no paper synced to github
 latex/
+
+#generated graphs and simulation runs, rebuilt on the cluster
+data/
+
+#python and numba caches
+__pycache__/
